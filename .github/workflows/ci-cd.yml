@@ -29,7 +29,7 @@ jobs:
         run: bandit -r src/
 
       - name: OWASP ZAP Scan
-        run: echo "DAST scan placeholder: esegui ZAP in container o VM separata"
+        run: echo "DAST scan placeholder: run ZAP in a separate container or VM."
 
   docker-deploy:
     runs-on: ubuntu-latest
@@ -39,4 +39,4 @@ jobs:
       - name: Build Docker Image
         run: docker build -t myapp:latest .
       - name: Push & Deploy
-        run: echo "Deploy placeholder con rollback automatico in caso di errori"
+        run: echo "Placeholder deployment with automatic rollback in case of errors."
